@@ -6,6 +6,7 @@
     --black: #000;
     --white: #fff;
 
+    --width-container: 1620px;
     --between-section: 180px;
     --horizontal-padding-container: clamp(16px, 2.5vmin, 30px);
 }
@@ -216,7 +217,7 @@ ul {
 
 .container {
     width: 100%;
-    max-width: calc(1128px + (var(--horizontal-padding-container) * 2)); // ширина самого контейнера + боковые паддинги
+    max-width: calc(var(--width-container) + (var(--horizontal-padding-container) * 2)); // ширина самого контейнера + боковые паддинги
     margin: auto;
     padding-left: var(--horizontal-padding-container);
     padding-right: var(--horizontal-padding-container);
